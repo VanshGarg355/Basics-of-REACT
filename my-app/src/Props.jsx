@@ -48,7 +48,7 @@ Student.defaultProps = {
     name: "Guest",
     age: 10,
     isStudent: false
-};
+};  
 
 
 // Export component to use in other files
