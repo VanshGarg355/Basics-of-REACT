@@ -8,7 +8,7 @@ const food3= "orange";
         <li>Food Items:</li>
         <li>{food1}</li>
         <li>{food2}</li>
-        <li>{food3}</li>
+        <li>{food3.toUpperCase()}</li>
     </ul>
      
   );
