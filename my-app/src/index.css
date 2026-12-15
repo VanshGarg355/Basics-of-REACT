@@ -21,3 +21,20 @@ border-radius: 10px;
     font-size: 1em;
     color: #555;
 }    
+
+.list-items{ 
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    color: #865c5c;
+}
+
+.list-category{
+    text-align: center;
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #8db520;
+}
+
