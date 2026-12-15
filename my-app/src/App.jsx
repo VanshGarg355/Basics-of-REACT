@@ -5,6 +5,8 @@ import Food from "./Food.jsx";
 import Card from "./Card.jsx";
 import Student from "./Props.jsx";
 import List from "./List.jsx";
+import "./Click_Event.jsx";
+import Click_Event from "./Click_Event.jsx";
 
 function App() {
 
@@ -42,6 +44,10 @@ const Vegetables = [
  
        <List items={fruits} calories="Fruits" />
        <List items={Vegetables} calories="Vegetables" />
+
+
+
+       <Click_Event />
       <Footer />
     </>
   );
