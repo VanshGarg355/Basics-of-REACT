@@ -8,6 +8,8 @@ import List from "./List.jsx";
 import "./Click_Event.jsx";
 import Click_Event from "./Click_Event.jsx";
 import React_Hook from "./React_Hook.jsx";
+import OnChange from "./OnChange.jsx";
+
 function App() {
 
 const fruits = [
@@ -51,6 +53,8 @@ const Vegetables = [
 
 
        <React_Hook />
+
+       <OnChange />
       <Footer />
     </>
   );
