@@ -20,8 +20,10 @@ function Click_Event() {
 
 const handleClick = (e) => e.target.style.backgroundColor = "red";
 
-return (
+return (<>
     <button onDoubleClick={handleClick}>Click Me</button>
+    <hr></hr>
+    </>
   );
 }
 

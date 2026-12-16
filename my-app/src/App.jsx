@@ -7,7 +7,7 @@ import Student from "./Props.jsx";
 import List from "./List.jsx";
 import "./Click_Event.jsx";
 import Click_Event from "./Click_Event.jsx";
-
+import React_Hook from "./React_Hook.jsx";
 function App() {
 
 const fruits = [
@@ -48,6 +48,9 @@ const Vegetables = [
 
 
        <Click_Event />
+
+
+       <React_Hook />
       <Footer />
     </>
   );
