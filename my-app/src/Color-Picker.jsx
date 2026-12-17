@@ -1,7 +1,7 @@
 import React, {useState} from "react";
 
 function ColorPicker(){
-const [color, setColor] = useState("#000000");
+const [color, setColor] = useState("#66b5e0");
 
 function HandlecolorChange(e){
     setColor(e.target.value);
