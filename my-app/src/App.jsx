@@ -9,6 +9,7 @@ import "./Click_Event.jsx";
 import Click_Event from "./Click_Event.jsx";
 import React_Hook from "./React_Hook.jsx";
 import OnChange from "./OnChange.jsx";
+import ColorPicker from "./Color-Picker.jsx";
 
 function App() {
 
@@ -55,6 +56,8 @@ const Vegetables = [
        <React_Hook />
 
        <OnChange />
+
+       <ColorPicker />
       <Footer />
     </>
   );

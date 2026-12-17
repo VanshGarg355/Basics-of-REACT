@@ -23,6 +23,8 @@ function handleQuantityChange(e){
             <p>Your name is: {name}</p>
             <input type="number" placeholder="Enter quantity" onChange={handleQuantityChange} />
             <p>Quantity: {quantity}</p>
+            <hr></hr>
+            <hr></hr>
         </div>
         </>
     )
