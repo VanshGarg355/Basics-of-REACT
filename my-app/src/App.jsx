@@ -11,6 +11,7 @@ import React_Hook from "./React_Hook.jsx";
 import OnChange from "./OnChange.jsx";
 import ColorPicker from "./Color-Picker.jsx";
 import UpdaterFunction from "./Updater_fxn.jsx";
+import UpdateObject from "./Update_Object.jsx";
 
 function App() {
 
@@ -61,6 +62,8 @@ const Vegetables = [
        <ColorPicker />
 
        <UpdaterFunction />
+
+       <UpdateObject/>
       <Footer />
     </>
   );
