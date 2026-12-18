@@ -31,6 +31,8 @@ function UpdateObject() {
         <input type="text" value={car.make} onChange={HandleMakeChange} />
 
         <input type="text" value={car.modal} onChange={HandleModalChange} />
+        <hr></hr>
+        <hr></hr>
       </div>
     </>
   );
