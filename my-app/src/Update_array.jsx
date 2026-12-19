@@ -1,16 +1,16 @@
 import React, { useState } from "react";
 
 function UpdateArray() {
-  const [food, setfood] = useState(["apple", "orange", "banana"]);
+  const [food, setFood] = useState(["apple", "orange", "banana"]);
 
   function handleAddFood() {
     const newFood = document.getElementById("foodInput").value;
     document.getElementById("foodInput").value = "";
-    setfood((foods) => [...food, newFood]);
+    setFood((foods) => [...food, newFood]);
   }
 
   function handleRemoveFood(index) {
-   setFoods(foods.filter((_, i) => i !== index));
+   setFood(food.filter((_, i) => i !== index));
   }
 
   return (
