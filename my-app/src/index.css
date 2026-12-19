@@ -55,3 +55,112 @@ border-radius: 10px;
     margin: 10px;
     padding: 5px 10px;
 }
+
+
+
+.to-do-list {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.to-do-list h1 {
+    font-size: 2.5rem;
+    color: #6c63ff;
+    margin-bottom: 25px;
+}
+
+.to-do-list input {
+    padding: 12px;
+    width: 250px;
+    font-size: 16px;
+    border: 2px solid #6c63ff;
+    border-radius: 8px;
+    outline: none;
+}
+
+.Add-button {
+    padding: 12px 20px;
+    margin-left: 10px;
+    background-color: #6c63ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.Add-button:hover {
+    background-color: #5148d8;
+}
+
+ol {
+    width: 400px;
+    margin: 30px auto;
+    padding: 0;
+    list-style-position: inside;
+}
+
+li {
+    background-color: #f3f0ff;
+    margin-bottom: 12px;
+    padding: 15px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.task {
+    flex: 1;
+    text-align: left;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+li button {
+    padding: 7px 10px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.delete-button {
+    background-color: #e74c3c;
+}
+
+.delete-button:hover {
+    background-color: #c0392b;
+}
+
+.up-button {
+    background-color: #3498db;
+}
+
+.up-button:hover {
+    background-color: #217dbb;
+}
+
+.down-button {
+    background-color: #27ae60;
+}
+
+.down-button:hover {
+    background-color: #1e8449;
+}
+
+@media (max-width: 500px) {
+    ol {
+        width: 95%;
+    }
+
+    .to-do-list input {
+        width: 55%;
+    }
+
+    li {
+        flex-wrap: wrap;
+    }
+}

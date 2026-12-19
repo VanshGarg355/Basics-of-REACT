@@ -13,7 +13,8 @@ import ColorPicker from "./Color-Picker.jsx";
 import UpdaterFunction from "./Updater_fxn.jsx";
 import UpdateObject from "./Update_Object.jsx";
 import UpdateArray from "./Update_array.jsx";
-
+import ToDoList from "./TO_DO_LIST.jsx";
+import UseEffect from "./UseEffect.jsx";
 function App() {
 
 const fruits = [
@@ -67,6 +68,10 @@ const Vegetables = [
        <UpdateObject/>
 
        <UpdateArray/>
+
+       <ToDoList/>
+
+<UseEffect />
       <Footer />
     </>
   );
