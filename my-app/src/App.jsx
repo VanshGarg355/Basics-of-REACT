@@ -12,6 +12,7 @@ import OnChange from "./OnChange.jsx";
 import ColorPicker from "./Color-Picker.jsx";
 import UpdaterFunction from "./Updater_fxn.jsx";
 import UpdateObject from "./Update_Object.jsx";
+import UpdateArray from "./Update_array.jsx";
 
 function App() {
 
@@ -64,6 +65,8 @@ const Vegetables = [
        <UpdaterFunction />
 
        <UpdateObject/>
+
+       <UpdateArray/>
       <Footer />
     </>
   );
